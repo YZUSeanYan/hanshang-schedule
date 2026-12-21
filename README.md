@@ -2,7 +2,7 @@
 
 邗上课表是一套面向扬州大学学生的课表管理项目，包含 Flutter Android App、FastAPI 后端、PWA 网页版、官网、管理端及手表/鸿蒙/iOS 移植工程。
 
-**当前 Android 版本：2.0.4+68** · **License：MIT**
+**当前 Android 版本：2.0.4+68** · **License：MITNC-1.0**
 
 ## 主要功能
 
@@ -75,4 +75,4 @@ pip install -r requirements.txt
 
 ## License
 
-[MIT](LICENSE)。第三方插件、图标与外部数据遵循各自原始许可；使用时请保留相应归属说明。
+本项目采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)，仅授权 Sean Yan（YZUSeanYan）拥有版权且未另行许可的原创源码。第三方插件（含阿里云推送）、库、图标及外部数据等沿用各自许可。此前已授出的 MIT 许可不受影响。
