@@ -74,4 +74,4 @@ app/
 
 ## License
 
-[MIT](LICENSE)
+本项目采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)，仅授权 Sean Yan（YZUSeanYan）拥有版权且未另行许可的原创源码。第三方插件（含阿里云推送）、库、图标及外部数据等沿用各自许可。此前已授出的 MIT 许可不受影响。
